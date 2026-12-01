@@ -1,4 +1,4 @@
-pyTelegramBotAPI
+aiogram
 redis
 ImageHash
 Pillow
